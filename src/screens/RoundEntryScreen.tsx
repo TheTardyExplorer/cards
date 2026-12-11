@@ -85,9 +85,6 @@ export function RoundEntryScreen({
       <main className="page entry-page">
         <section className="entry-head panel">
           <div>
-            <p className="eyebrow">
-              {isEditing ? 'Correct the scorecard' : 'Enter the hand'}
-            </p>
             <h1>Round {round}</h1>
             <p className="entry-head__sub">
               {cardsForRound(round)} cards each · {wildNameForRound(round)} wild

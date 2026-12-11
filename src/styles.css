@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------
-   Five Crowns Scorecard
+   Scorecard
    A table-side scorekeeper: felt, cream, and a little gold.
 ---------------------------------------------------------------- */
 
@@ -224,51 +224,12 @@ a {
   min-width: 0;
 }
 
-.brand__suits {
-  font-size: 0.72rem;
-  gap: 1px;
-}
-
 .brand__name {
   font-family: var(--font-display);
   font-size: clamp(1.05rem, 3vw, 1.3rem);
   font-weight: 600;
   letter-spacing: 0.01em;
   white-space: nowrap;
-}
-
-.brand__tag {
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--gold-300);
-  border-left: 1px solid var(--line-strong);
-  padding-left: 10px;
-  white-space: nowrap;
-}
-
-.suit-row {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-}
-
-.suit {
-  font-size: 1em;
-  line-height: 1;
-}
-
-.suit--star {
-  color: var(--gold-400);
-}
-
-.suit--red {
-  color: var(--red-soft);
-}
-
-.suit--ink {
-  color: var(--cream-dim);
 }
 
 .topbar__titles {
@@ -393,18 +354,6 @@ a {
   border: 1px solid var(--line);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-card);
-}
-
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  margin: 0 0 7px;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold-300);
 }
 
 .section-head {
@@ -594,104 +543,19 @@ a {
    Home
 ---------------------------------------------------------------- */
 
-.home-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
-  align-items: center;
-  gap: clamp(20px, 5vw, 48px);
-  padding: clamp(6px, 2vw, 22px) 0 clamp(26px, 5vw, 45px);
-}
-
-.home-hero__copy {
-  max-width: 650px;
-}
-
-.home-hero h1 {
-  margin: 0 0 16px;
-  font-size: clamp(2.55rem, 7.4vw, 4.8rem);
-  line-height: 0.94;
-  letter-spacing: -0.035em;
-  background: linear-gradient(180deg, #fffaf0 10%, #e5d6b6 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.home-hero__lede {
-  max-width: 48ch;
-  margin: 0 0 24px;
-  color: var(--muted);
-  font-size: clamp(0.95rem, 2.2vw, 1.06rem);
-  line-height: 1.6;
-}
-
-.home-hero__actions {
+.home-head {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-}
-
-.hero-art {
-  position: relative;
-  justify-self: center;
-  width: 210px;
-  height: 200px;
-}
-
-.hero-art__card {
-  position: absolute;
-  display: flex;
   align-items: center;
-  justify-content: center;
-  width: 112px;
-  aspect-ratio: 2.5 / 3.5;
-  border-radius: 13px;
-  background: linear-gradient(150deg, #fffbf2 0%, #eee1c8 100%);
-  border: 1px solid rgba(20, 35, 29, 0.1);
-  box-shadow: 0 22px 38px rgba(0, 0, 0, 0.36);
-  font-family: var(--font-display);
-  font-size: 2.5rem;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 0 clamp(20px, 4vw, 30px);
+}
+
+.home-head h1 {
+  font-size: clamp(2rem, 6vw, 2.8rem);
   line-height: 1;
-}
-
-.hero-art__card--one {
-  top: 34px;
-  left: 2px;
-  color: var(--red);
-  transform: rotate(-13deg);
-}
-
-.hero-art__card--two {
-  top: 24px;
-  right: 0;
-  color: var(--ink);
-  transform: rotate(11deg);
-}
-
-.hero-art__card--three {
-  z-index: 2;
-  top: 0;
-  left: 49px;
-  flex-direction: column;
-  gap: 5px;
-  color: var(--ink);
-  transform: rotate(2deg);
-  border-color: rgba(201, 168, 76, 0.55);
-}
-
-.hero-art__rank {
-  font-size: 4.4rem;
-  font-weight: 600;
-  letter-spacing: -0.05em;
-}
-
-.hero-art__wild {
-  font-family: var(--font-body);
-  font-size: 0.58rem;
-  font-weight: 800;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold-600);
+  letter-spacing: -0.03em;
 }
 
 .active-game {
@@ -750,26 +614,6 @@ a {
 
 .active-game__resume {
   flex: 0 0 auto;
-}
-
-.live-dot {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--gold-300);
-  box-shadow: 0 0 0 4px rgba(227, 199, 106, 0.13);
-  animation: breathe 2.8s ease-in-out infinite;
-}
-
-@keyframes breathe {
-  0%,
-  100% {
-    opacity: 0.65;
-  }
-  50% {
-    opacity: 1;
-  }
 }
 
 .active-game__players {
@@ -1283,10 +1127,6 @@ a {
   flex-direction: column;
   min-width: 0;
   line-height: 1.2;
-}
-
-.deal-card__copy .eyebrow {
-  margin-bottom: 2px;
 }
 
 .deal-card__copy strong {
@@ -2137,10 +1977,6 @@ button.round-th:hover {
   box-shadow: 0 0 44px rgba(227, 199, 106, 0.18);
 }
 
-.winner-card .eyebrow {
-  justify-content: center;
-}
-
 .winner-card h1 {
   margin-bottom: 8px;
   font-size: clamp(2.2rem, 7vw, 3.7rem);
@@ -2459,23 +2295,11 @@ button.round-th:hover {
 ---------------------------------------------------------------- */
 
 @media (max-width: 700px) {
-  .hero-art {
-    display: none;
-  }
-
-  .home-hero {
-    grid-template-columns: 1fr;
-  }
-
-  .home-hero h1 {
-    font-size: clamp(2.6rem, 12vw, 3.6rem);
+  .home-head .btn {
+    flex: 1 0 100%;
   }
 
   .topbar__pill {
-    display: none;
-  }
-
-  .brand__tag {
     display: none;
   }
 

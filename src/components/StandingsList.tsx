@@ -19,10 +19,7 @@ export function StandingsList({
   return (
     <section className={`panel standings-panel ${compact ? 'is-compact' : ''}`}>
       <div className="panel-heading">
-        <div>
-          <p className="eyebrow">Standings</p>
-          <h2>Low score wins</h2>
-        </div>
+        <h2>Standings</h2>
         {game.status === 'complete' ? (
           <span className="pill pill--muted">Final</span>
         ) : null}

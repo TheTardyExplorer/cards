@@ -318,7 +318,7 @@ export default function App() {
     const url = URL.createObjectURL(blob)
     const link = document.createElement('a')
     link.href = url
-    link.download = `five-crowns-${new Date().toISOString().slice(0, 10)}.json`
+    link.download = `scorecard-${new Date().toISOString().slice(0, 10)}.json`
     document.body.appendChild(link)
     link.click()
     link.remove()

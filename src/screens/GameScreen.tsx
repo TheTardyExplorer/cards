@@ -60,7 +60,6 @@ export function GameScreen({
       <TopBar
         onBack={onBack}
         title={`Round ${round} of 11`}
-        subtitle="Five Crowns scorecard"
         right={
           <button
             type="button"
@@ -78,7 +77,6 @@ export function GameScreen({
           <aside className="game-rail">
             <section className="round-hero panel" aria-labelledby="round-title">
               <div className="round-hero__copy">
-                <p className="eyebrow">Current hand</p>
                 <h1 id="round-title">Round {round}</h1>
                 <p className="round-hero__sub">
                   {cardsForRound(round)} cards each
@@ -98,7 +96,6 @@ export function GameScreen({
                 <CrownIcon size={26} />
               </span>
               <div className="deal-card__copy">
-                <p className="eyebrow">Dealing</p>
                 <strong>{dealer.name}</strong>
                 <span>{firstPlayer.name} plays first</span>
               </div>
@@ -147,7 +144,6 @@ export function GameScreen({
           <section className="game-main" aria-labelledby="scorecard-title">
             <div className="section-head">
               <div>
-                <p className="eyebrow">Scorecard</p>
                 <h2 id="scorecard-title">Round by round</h2>
               </div>
               <span className="section-head__count">

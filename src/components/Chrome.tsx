@@ -1,32 +1,10 @@
 import type { ReactNode } from 'react'
 import { ChevronLeftIcon } from './Icons'
 
-const SUITS = [
-  { glyph: '★', className: 'suit--star' },
-  { glyph: '♥', className: 'suit--red' },
-  { glyph: '♠', className: 'suit--ink' },
-  { glyph: '♣', className: 'suit--ink' },
-  { glyph: '♦', className: 'suit--red' },
-]
-
-export function SuitRow({ className = '' }: { className?: string }) {
-  return (
-    <span className={`suit-row ${className}`} aria-hidden="true">
-      {SUITS.map((suit) => (
-        <span key={suit.glyph} className={`suit ${suit.className}`}>
-          {suit.glyph}
-        </span>
-      ))}
-    </span>
-  )
-}
-
 export function Brand() {
   return (
     <div className="brand">
-      <SuitRow className="brand__suits" />
-      <span className="brand__name">Five Crowns</span>
-      <span className="brand__tag">Scorecard</span>
+      <span className="brand__name">Scorecard</span>
     </div>
   )
 }

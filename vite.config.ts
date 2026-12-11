@@ -12,10 +12,10 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
-        name: 'Five Crowns Scorecard',
-        short_name: 'Five Crowns',
+        name: 'Scorecard',
+        short_name: 'Scorecard',
         description:
-          'A table-side scorecard for Five Crowns. Track hands, wild cards, dealers, and the running standings.',
+          'A table-side scorecard. Track rounds, wild cards, dealers, and the running standings.',
         theme_color: '#071b16',
         background_color: '#071b16',
         display: 'standalone',

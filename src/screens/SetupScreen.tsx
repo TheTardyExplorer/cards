@@ -155,18 +155,14 @@ export function SetupScreen({
       <TopBar
         onBack={onCancel}
         title={mode === 'rematch' ? 'Rematch' : 'New game'}
-        subtitle="Set the table"
       />
       <main className="page setup-page">
         <form onSubmit={handleSubmit} noValidate>
           <header className="setup-head">
-            <p className="eyebrow">Game setup</p>
-            <h1>
-              {mode === 'rematch' ? 'Run it back.' : 'Who is playing?'}
-            </h1>
+            <h1>Table setup</h1>
             <p className="setup-head__lede">
-              Add everyone in seating order. The deal moves clockwise from the
-              first dealer.
+              Add 2–12 players in seating order. The deal moves clockwise from
+              the first dealer.
             </p>
           </header>
 
@@ -179,10 +175,7 @@ export function SetupScreen({
 
           <section className="panel setup-panel" aria-labelledby="players-title">
             <div className="panel-heading">
-              <div>
-                <p className="eyebrow">Roster</p>
-                <h2 id="players-title">Players</h2>
-              </div>
+              <h2 id="players-title">Players</h2>
               <span className="pill pill--muted">
                 {players.length} / {MAX_PLAYERS}
               </span>
@@ -271,18 +264,15 @@ export function SetupScreen({
             </button>
             {players.length > 7 ? (
               <p className="setup-note">
-                With 8 or more players, combine a second Five Crowns set so
-                there are enough cards. The scorecard handles the rest.
+                With 8 or more players, combine a second deck so there are
+                enough cards.
               </p>
             ) : null}
           </section>
 
           <section className="panel setup-panel" aria-labelledby="settings-title">
             <div className="panel-heading">
-              <div>
-                <p className="eyebrow">Table settings</p>
-                <h2 id="settings-title">First deal</h2>
-              </div>
+              <h2 id="settings-title">First deal</h2>
             </div>
 
             <div className="setup-settings">
@@ -343,7 +333,9 @@ export function SetupScreen({
           <div className="setup-actions">
             <p className="setup-actions__hint">
               {canStart
-                ? `${players.length} players ready · 11 rounds · lowest score wins`
+                ? `${players.length} players · ${
+                    LAST_ROUND - startRound + 1
+                  } rounds · lowest score wins`
                 : `Add ${MIN_PLAYERS}–${MAX_PLAYERS} players with unique names to start.`}
             </p>
             <button

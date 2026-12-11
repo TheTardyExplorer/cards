@@ -1,8 +1,8 @@
-# Five Crowns Scorecard
+# Scorecard
 
 **Live app:** https://thetardyexplorer.github.io/cards/
 
-A table-side scorecard for the card game Five Crowns. One device sits on the
+A table-side scorecard for a rummy-style card game. One device sits on the
 table, everyone calls out their leftover points, and the app keeps the running
 standings, the deal, and the wild card for each round.
 
@@ -21,12 +21,11 @@ network connection needed after the first load.
 - **Undo last round**, **end game early**, and **rematch** with the same players.
 - **Past games** are read-only and kept in local history.
 - **Backup and restore** every game as a JSON file.
-- Works offline and can be installed to the home screen on iPhone, iPad, and
+- Works offline and can be installed to the home screen on phone, tablet, and
   desktop.
 
-All data lives in `localStorage` on the device under the key
-`five-crowns-scorecard:v1`. Clearing site data removes the history, so export a
-backup before you do.
+All data lives in `localStorage` on the device under the key `scorecard:v1`.
+Clearing site data removes the history, so export a backup before you do.
 
 ## Development
 

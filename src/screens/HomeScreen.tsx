@@ -50,57 +50,18 @@ export function HomeScreen({
         }
       />
       <main className="page home-page">
-        <section className="home-hero">
-          <div className="home-hero__copy">
-            <p className="eyebrow">Five Crowns scorekeeper</p>
-            <h1>
-              Every hand.
-              <br />
-              Every wild.
-            </h1>
-            <p className="home-hero__lede">
-              Keep the running scorecard, follow the deal, and settle the table
-              without hunting for a pen.
-            </p>
-            <div className="home-hero__actions">
-              <button
-                type="button"
-                className="btn btn--gold"
-                onClick={onNewGame}
-              >
-                <PlusIcon size={19} />
-                New game
-              </button>
-              {activeGame ? (
-                <button
-                  type="button"
-                  className="btn btn--ghost"
-                  onClick={onResume}
-                >
-                  Resume round {activeGame.currentRound}
-                  <ChevronRightIcon size={18} />
-                </button>
-              ) : null}
-            </div>
-          </div>
-          <div className="hero-art" aria-hidden="true">
-            <span className="hero-art__card hero-art__card--one">♥</span>
-            <span className="hero-art__card hero-art__card--two">♣</span>
-            <span className="hero-art__card hero-art__card--three">
-              <span className="hero-art__rank">7</span>
-              <span className="hero-art__wild">Wild</span>
-            </span>
-          </div>
-        </section>
+        <header className="home-head">
+          <h1>Your games</h1>
+          <button type="button" className="btn btn--gold" onClick={onNewGame}>
+            <PlusIcon size={19} />
+            New game
+          </button>
+        </header>
 
         {activeGame ? (
           <section className="active-game panel" aria-labelledby="active-title">
             <div className="active-game__top">
               <div>
-                <p className="eyebrow">
-                  <span className="live-dot" />
-                  In progress
-                </p>
                 <h2 id="active-title">
                   Round {activeGame.currentRound}
                   <span className="active-game__of">
@@ -156,10 +117,7 @@ export function HomeScreen({
 
         <section className="history-section" aria-labelledby="history-title">
           <div className="section-head">
-            <div>
-              <p className="eyebrow">The record book</p>
-              <h2 id="history-title">Past games</h2>
-            </div>
+            <h2 id="history-title">Past games</h2>
             <span className="section-head__count">
               {pluralize(history.length, 'game')}
             </span>
@@ -171,10 +129,7 @@ export function HomeScreen({
                 <TrophyIcon size={28} />
               </span>
               <h3>No finished games yet</h3>
-              <p>
-                When a game ends, the full scorecard lands here — read-only, so
-                the record stays honest.
-              </p>
+              <p>Finished games appear here and stay read-only.</p>
             </div>
           ) : (
             <div className="history-list">
@@ -218,8 +173,8 @@ export function HomeScreen({
 
         <footer className="data-tools">
           <span className="data-tools__note">
-            Scores live on this device. Back them up before clearing browser
-            data.
+            Scores are stored on this device. Export a backup before clearing
+            browser data.
           </span>
           <div className="data-tools__buttons">
             <button

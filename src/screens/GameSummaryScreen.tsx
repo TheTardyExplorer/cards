@@ -40,9 +40,6 @@ export function GameSummaryScreen({
           <span className="winner-card__crown">
             <CrownIcon size={56} />
           </span>
-          <p className="eyebrow">
-            {game.endedEarly ? 'Game ended early' : 'After eleven rounds'}
-          </p>
           <h1>
             {isTie ? `${formatNameList(winners)} tie` : `${winners[0]} wins`}
           </h1>
@@ -74,7 +71,6 @@ export function GameSummaryScreen({
           <div className="summary-main">
             <div className="section-head">
               <div>
-                <p className="eyebrow">Scorecard</p>
                 <h2>Every round</h2>
               </div>
               <span className="section-head__count">

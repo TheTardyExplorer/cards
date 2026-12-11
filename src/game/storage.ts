@@ -7,7 +7,7 @@ import type {
   RoundEntry,
 } from './types'
 
-const STORAGE_KEY = 'five-crowns-scorecard:v1'
+const STORAGE_KEY = 'scorecard:v1'
 
 export function emptyData(): AppData {
   return { version: 1, activeGameId: null, games: [] }
