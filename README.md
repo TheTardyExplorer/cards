@@ -1,5 +1,7 @@
 # Five Crowns Scorecard
 
+**Live app:** https://thetardyexplorer.github.io/cards/
+
 A table-side scorecard for the card game Five Crowns. One device sits on the
 table, everyone calls out their leftover points, and the app keeps the running
 standings, the deal, and the wild card for each round.
